@@ -116,7 +116,7 @@ O sistema segue uma arquitetura RAG (Retrieval-Augmented Generation):
     Ou usando pip:
 
     ```bash
-    pip install -r requirements.txt
+    pip install .
     ```
 
 3. **Configure as variáveis de ambiente**
